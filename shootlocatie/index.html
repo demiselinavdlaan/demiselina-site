@@ -12,103 +12,111 @@
 <meta property="og:url" content="https://demiselina.com/shootlocatie/">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#ffffff">
-<link rel="preload" href="fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=9">
+<link rel="preload" href="fonts/script.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=11">
 </head>
 <body>
 
-<header class="hero">
-  <img class="hero-img" src="img/woonkamer-uitzicht.jpg" alt="Woonkamer met crèmekleurige hoekbank en uitzicht over Amsterdam" fetchpriority="high">
-  <div class="hero-fade"></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f4f4f4"/><stop offset=".45" stop-color="#a9a9a9"/><stop offset=".7" stop-color="#e9e9e9"/><stop offset="1" stop-color="#8f8f8f"/>
+    </linearGradient>
+    <symbol id="clip" viewBox="0 0 26 64">
+      <path d="M17 16v30a5 5 0 0 1-10 0V12a8 8 0 0 1 16 0v36a11 11 0 0 1-22 0V18" fill="none" stroke="url(#metal)" stroke-width="2.4" stroke-linecap="round"/>
+    </symbol>
+  </defs>
+</svg>
 
-  <div class="hero-top">
-    <span class="pill">Shootlocatie Amsterdam</span>
-  </div>
-
-  <div class="reading r1"><span class="cross"></span><span class="lab">Verdieping</span><span class="val">16</span></div>
-  <div class="reading r2"><span class="cross"></span><span class="lab">Ramen</span><span class="val">Vloer tot plafond</span></div>
-
-  <div class="hero-text">
-    <h1>Licht appartement op de 16e verdieping <span class="soft">naast metrostation Noord</span></h1>
-    <a class="btn" href="#boeken">Bekijk beschikbaarheid</a>
-  </div>
+<header class="top">
+  <span class="wm"><b>SHOOTLOCATIE</b> AMSTERDAM</span>
 </header>
 
 <main>
 
-  <section class="sec wrap">
-    <p class="label">Het appartement</p>
-    <h2>Rustig, hoog boven de stad. <span class="soft">De hele dag daglicht, en bij zonsondergang een oranje slaapkamer.</span></h2>
-    <p class="body">Het interieur is warm en minimalistisch: een crèmekleurige hoekbank, een glazen salontafel, een lichte visgraatvloer en gordijnen van linnen en vitrage. De keuken is helemaal beige, met een keukeneiland en geen afzuigkap in beeld.</p>
-  </section>
-
-  <section class="gallery" aria-label="Foto's van het appartement">
-    <figure class="g wide"><img src="img/woonkamer.jpg" data-full="img/woonkamer.jpg" alt="Woonkamer met visgraatvloer en ramen van vloer tot plafond" loading="lazy"></figure>
-    <figure class="g"><img src="img/eethoek-s.jpg" data-full="img/eethoek.jpg" alt="Eethoek aan het keukeneiland met glazen hanglampen" loading="lazy"></figure>
-    <figure class="g"><img src="img/slaapkamer-zonsondergang-s.jpg" data-full="img/slaapkamer-zonsondergang.jpg" alt="Slaapkamer met uitzicht bij zonsondergang" loading="lazy"></figure>
-    <figure class="g"><img src="img/hoekbank-s.jpg" data-full="img/hoekbank.jpg" alt="Crèmekleurige hoekbank met glazen salontafel" loading="lazy"></figure>
-    <figure class="g"><img src="img/werkplek-s.jpg" data-full="img/werkplek.jpg" alt="Werkplek met glazen bureau, plant en vitrage" loading="lazy"></figure>
-  </section>
-
-  <section class="sec wrap">
-    <p class="label">Praktisch</p>
-    <dl class="info">
-      <div><dt>Ruimtes</dt><dd>Woonkamer, eethoek, keukeneiland, slaapkamer, werkplek en badkamer</dd></div>
-      <div><dt>Geschikt voor</dt><dd>Lifestyle, beauty, fashion, content en kleine filmopnames</dd></div>
-      <div><dt>Ligging</dt><dd>Amsterdam-Noord, naast metro Noord, twee haltes van Centraal</dd></div>
-      <div><dt>Verdieping</dt><dd>16e, met uitzicht over de stad</dd></div>
-      <div><dt>Parkeren</dt><dd>Eigen parkeerplaats voor &eacute;&eacute;n auto</dd></div>
-      <div><dt>Adres</dt><dd>Na je boeking</dd></div>
-    </dl>
-  </section>
-
-  <section class="sec wrap refs-head">
-    <p class="label">Eerder hier geschoten</p>
-    <h2>Zo ziet content hier eruit. <span class="soft">Van een ochtendroutine tot een productshoot.</span></h2>
-  </section>
-  <section class="gallery refs" aria-label="Eerdere shoots in het appartement">
-    <figure class="g"><img src="img/ref-raam-s.jpg" data-full="img/ref-raam.jpg" alt="Portret bij het raam met uitzicht" loading="lazy"></figure>
-    <figure class="g"><img src="img/ref-matcha-s.jpg" data-full="img/ref-matcha.jpg" alt="Matcha op het keukeneiland" loading="lazy"></figure>
-    <figure class="g"><img src="img/ref-bed-s.jpg" data-full="img/ref-bed.jpg" alt="Ochtend op bed met uitzicht over de stad" loading="lazy"></figure>
-    <figure class="g"><img src="img/ref-product-s.jpg" data-full="img/ref-product.jpg" alt="Productshoot op het bed" loading="lazy"></figure>
-    <figure class="g"><img src="img/ref-badkamer-s.jpg" data-full="img/ref-badkamer.jpg" alt="Spiegelfoto in de badkamer" loading="lazy"></figure>
-    <figure class="g"><img src="img/ref-badkamer-detail-s.jpg" data-full="img/ref-badkamer-detail.jpg" alt="Detail in de badkamer" loading="lazy"></figure>
-  </section>
-
-  <section class="sec wrap" id="boeken">
-    <p class="label">Boeken</p>
-    <h2>Kies je dag. <span class="soft">Je betaalt direct bij het boeken.</span></h2>
-
-    <div class="prices">
-      <a class="card price" href="https://cal.com/demiselinavdlaan/halve-dag" data-cal-link="demiselinavdlaan/halve-dag" data-cal-namespace="shoot" data-cal-config='{"layout":"month_view"}'>
-        <span class="p-head"><span class="p-name">Halve dag</span><span class="p-dur">4 uur</span></span>
-        <span class="p-amount">&euro;350</span>
-        <span class="p-btn">Boek een halve dag</span>
-      </a>
-      <a class="card price" href="https://cal.com/demiselinavdlaan/hele-dag" data-cal-link="demiselinavdlaan/hele-dag" data-cal-namespace="shoot" data-cal-config='{"layout":"month_view"}'>
-        <span class="p-head"><span class="p-name">Hele dag</span><span class="p-dur">8 uur</span></span>
-        <span class="p-amount">&euro;600</span>
-        <span class="p-btn">Boek een hele dag</span>
-      </a>
+  <section class="cover">
+    <div class="collage c-cover">
+      <figure class="ph p1"><img src="img/woonkamer-uitzicht-s.jpg" data-full="img/woonkamer-uitzicht.jpg" alt="Woonkamer met hoekbank en uitzicht over Amsterdam"></figure>
+      <figure class="ph p2"><img src="img/slaapkamer-zonsondergang-s.jpg" data-full="img/slaapkamer-zonsondergang.jpg" alt="Slaapkamer bij zonsondergang"></figure>
+      <figure class="ph p3"><img src="img/eethoek-s.jpg" data-full="img/eethoek.jpg" alt="Eethoek aan het keukeneiland"><svg class="clip"><use href="#clip"/></svg></figure>
+      <figure class="ph p4"><img src="img/werkplek-s.jpg" data-full="img/werkplek.jpg" alt="Werkplek met glazen bureau en plant"></figure>
     </div>
 
-    <div class="notes-wrap">
-      <p class="label">Goed om te weten</p>
-      <ol class="notes">
-        <li>Annuleren is gratis tot 7 dagen voor je shoot</li>
-        <li>Roken is niet toegestaan</li>
-        <li>Meubels gaan alleen in overleg aan de kant</li>
-        <li>Je laat het appartement achter zoals je het aantrof</li>
-      </ol>
-    </div>
+    <h1 class="script">Shootlocatie Amsterdam</h1>
+    <p class="by">Licht appartement op de 16e verdieping, naast metro Noord</p>
 
-    <p class="contact">Vragen of een langere boeking? <a href="mailto:info@demiselina.com?subject=Shootlocatie%20Amsterdam">info@demiselina.com</a></p>
+    <div class="cover-text">
+      <p class="just">Een rustig appartement hoog boven de stad, met ramen van vloer tot plafond en de hele dag daglicht. Bij zonsondergang kleurt de slaapkamer oranje. Je boekt het hele appartement per halve of hele dag.</p>
+      <a class="btn" href="#boeken">Bekijk beschikbaarheid</a>
+    </div>
+  </section>
+
+  <section class="block">
+    <h2 class="caps">Het appartement</h2>
+    <p class="just narrow">Het interieur is warm en minimalistisch: een crèmekleurige hoekbank, een glazen salontafel, een lichte visgraatvloer en gordijnen van linnen en vitrage. De keuken is helemaal beige, met een keukeneiland en geen afzuigkap in beeld.</p>
+    <p class="wm-small"><b>SHOOTLOCATIE</b> AMSTERDAM</p>
+  </section>
+
+  <section class="grid" aria-label="Foto's van het appartement">
+    <figure><img src="img/woonkamer-s.jpg" data-full="img/woonkamer.jpg" alt="Woonkamer met visgraatvloer" loading="lazy"></figure>
+    <figure><img src="img/hoekbank-s.jpg" data-full="img/hoekbank.jpg" alt="Hoekbank met glazen salontafel" loading="lazy"></figure>
+    <figure><img src="img/eethoek-s.jpg" data-full="img/eethoek.jpg" alt="Eethoek met glazen hanglampen" loading="lazy"></figure>
+    <figure><img src="img/slaapkamer-zonsondergang-s.jpg" data-full="img/slaapkamer-zonsondergang.jpg" alt="Slaapkamer bij zonsondergang" loading="lazy"></figure>
+    <figure><img src="img/werkplek-s.jpg" data-full="img/werkplek.jpg" alt="Werkplek met glazen bureau" loading="lazy"></figure>
+    <figure><img src="img/woonkamer-uitzicht-s.jpg" data-full="img/woonkamer-uitzicht.jpg" alt="Woonkamer met uitzicht" loading="lazy"></figure>
+  </section>
+
+  <section class="refs">
+    <h2 class="script small">Eerder hier geschoten</h2>
+    <div class="collage c-refs">
+      <figure class="ph q1"><img src="img/ref-raam-s.jpg" data-full="img/ref-raam.jpg" alt="Portret bij het raam" loading="lazy"><svg class="clip"><use href="#clip"/></svg></figure>
+      <figure class="ph q2"><img src="img/ref-matcha-s.jpg" data-full="img/ref-matcha.jpg" alt="Matcha op het keukeneiland" loading="lazy"></figure>
+      <figure class="ph q3"><img src="img/ref-bed-s.jpg" data-full="img/ref-bed.jpg" alt="Ochtend op bed" loading="lazy"></figure>
+    </div>
+    <p class="just narrow">Van een ochtendroutine en een spiegelfoto in de badkamer tot een productshoot op bed. Het licht en het uitzicht doen het meeste werk.</p>
+    <div class="collage c-refs2">
+      <figure class="ph q4"><img src="img/ref-product-s.jpg" data-full="img/ref-product.jpg" alt="Productshoot op bed" loading="lazy"></figure>
+      <figure class="ph q5"><img src="img/ref-badkamer-s.jpg" data-full="img/ref-badkamer.jpg" alt="Spiegelfoto in de badkamer" loading="lazy"><svg class="clip"><use href="#clip"/></svg></figure>
+      <figure class="ph q6"><img src="img/ref-badkamer-detail-s.jpg" data-full="img/ref-badkamer-detail.jpg" alt="Detail in de badkamer" loading="lazy"></figure>
+    </div>
+    <p class="note">Zo ziet content hier eruit &lt;3</p>
+  </section>
+
+  <section class="block" id="boeken">
+    <h2 class="caps">Boeken</h2>
+    <p class="just narrow">Kies een halve of een hele dag en direct een moment in de agenda. Je betaalt bij het boeken, en annuleren is gratis tot 7 dagen voor je shoot.</p>
+
+    <div class="options">
+      <div class="opt">
+        <div class="opt-row"><span class="caps-s">Halve dag &middot; 4 uur</span><span class="opt-price">&euro;350</span></div>
+        <a class="btn btn-block" href="https://cal.com/demiselinavdlaan/halve-dag" data-cal-link="demiselinavdlaan/halve-dag" data-cal-namespace="shoot" data-cal-config='{"layout":"month_view"}'>Boek een halve dag</a>
+      </div>
+      <div class="opt">
+        <div class="opt-row"><span class="caps-s">Hele dag &middot; 8 uur</span><span class="opt-price">&euro;600</span></div>
+        <a class="btn btn-block" href="https://cal.com/demiselinavdlaan/hele-dag" data-cal-link="demiselinavdlaan/hele-dag" data-cal-namespace="shoot" data-cal-config='{"layout":"month_view"}'>Boek een hele dag</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="block info">
+    <div class="col">
+      <h2 class="caps">Praktisch</h2>
+      <p class="just">Woonkamer, eethoek, keukeneiland, slaapkamer, werkplek en badkamer, op de 16e verdieping in Amsterdam-Noord. Naast metro Noord, twee haltes van Centraal. Eigen parkeerplaats voor &eacute;&eacute;n auto. Je krijgt het adres na je boeking.</p>
+    </div>
+    <div class="col">
+      <h2 class="caps">Goed om te weten</h2>
+      <p class="just">Geschikt voor lifestyle, beauty, fashion, content en kleine filmopnames. Roken is niet toegestaan, meubels gaan alleen in overleg aan de kant, en je laat het appartement achter zoals je het aantrof.</p>
+    </div>
+  </section>
+
+  <section class="block end">
+    <p class="note">Vragen of een langere boeking? <a href="mailto:info@demiselina.com?subject=Shootlocatie%20Amsterdam">info@demiselina.com</a></p>
   </section>
 
 </main>
 
-<footer class="foot wrap">
-  <span>Shootlocatie Amsterdam</span>
+<footer class="foot">
+  <span class="wm"><b>SHOOTLOCATIE</b> AMSTERDAM</span>
 </footer>
 
 <div class="lightbox" hidden>
@@ -120,7 +128,7 @@
 
 <script>
 (function () {
-  var imgs = Array.prototype.slice.call(document.querySelectorAll('.gallery img'));
+  var imgs = Array.prototype.slice.call(document.querySelectorAll('main img[data-full]'));
   var lb = document.querySelector('.lightbox');
   var big = lb.querySelector('img');
   var i = 0;
@@ -156,7 +164,7 @@
 <script>
 (function (C, A, L) { let p = function (a, ar) { a.q.push(ar); }; let d = C.document; C.Cal = C.Cal || function () { let cal = C.Cal; let ar = arguments; if (!cal.loaded) { cal.ns = {}; cal.q = cal.q || []; d.head.appendChild(d.createElement("script")).src = A; cal.loaded = true; } if (ar[0] === L) { const api = function () { p(api, arguments); }; const namespace = ar[1]; api.q = api.q || []; if (typeof namespace === "string") { cal.ns[namespace] = cal.ns[namespace] || api; p(cal.ns[namespace], ar); p(cal, ["initNamespace", namespace]); } else p(cal, ar); return; } p(cal, ar); }; })(window, "https://app.cal.com/embed/embed.js", "init");
 Cal("init", "shoot", { origin: "https://cal.com" });
-Cal.ns.shoot("ui", { theme: "light", cssVarsPerTheme: { light: { "cal-brand": "#18181b" } }, hideEventTypeDetails: false, layout: "month_view" });
+Cal.ns.shoot("ui", { theme: "light", cssVarsPerTheme: { light: { "cal-brand": "#1a1a1a" } }, hideEventTypeDetails: false, layout: "month_view" });
 </script>
 </body>
 </html>
