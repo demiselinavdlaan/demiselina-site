@@ -1,4 +1,3 @@
-@font-face { font-family: Script; src: url(fonts/script.woff2) format("woff2"); font-weight: 400; font-display: swap; }
 @font-face { font-family: SerifI; src: url(fonts/serif-italic.woff2) format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
 @font-face { font-family: Geist; src: url(fonts/geist.woff2) format("woff2"); font-weight: 100 900; font-display: swap; }
 
@@ -35,10 +34,11 @@ a { color: inherit; }
 .wrap { width: 100%; max-width: 920px; margin: 0 auto; padding: 0 24px; }
 
 .soft { color: var(--ink45); }
+h1 .soft, h2 .soft { font-family: SerifI, Georgia, serif; font-style: italic; font-weight: 400; letter-spacing: -0.01em; font-size: 1.08em; }
 
 .pill {
   display: inline-block;
-  font-family: Script, "Snell Roundhand", cursive; font-size: 30px; line-height: 1; color: #fff;
+  font-family: SerifI, Georgia, serif; font-style: italic; font-size: 24px; line-height: 1; color: #fff;
   text-shadow: 0 1px 12px rgba(24,24,27,.25);
 }
 
@@ -47,8 +47,8 @@ h1 { font-size: clamp(38px, 9.4vw, 76px); line-height: 1.0; }
 h2 { font-size: clamp(28px, 6.6vw, 48px); line-height: 1.06; max-width: 780px; }
 
 .label {
-  display: block; margin: 0 0 6px;
-  font-family: Script, "Snell Roundhand", cursive; font-size: 34px; line-height: 1.1; color: var(--rose);
+  display: block; margin: 0 0 10px;
+  font-family: SerifI, Georgia, serif; font-style: italic; font-size: 24px; line-height: 1.2; color: var(--rose);
 }
 
 /* Hero */
@@ -136,7 +136,7 @@ h2 { font-size: clamp(28px, 6.6vw, 48px); line-height: 1.06; max-width: 780px; }
 .foot {
   display: flex; justify-content: center; gap: 12px; white-space: nowrap;
   margin-top: 80px; padding: 22px 24px 40px; border-top: 1px solid var(--line);
-  font-family: Script, "Snell Roundhand", cursive; font-size: 22px; color: var(--muted);
+  font-family: SerifI, Georgia, serif; font-style: italic; font-size: 20px; color: var(--muted);
 }
 
 /* Lightbox */
@@ -147,3 +147,22 @@ h2 { font-size: clamp(28px, 6.6vw, 48px); line-height: 1.06; max-width: 780px; }
 .lb-close { top: 6px; right: 6px; }
 .lb-prev { left: 2px; top: 50%; transform: translateY(-50%); }
 .lb-next { right: 2px; top: 50%; transform: translateY(-50%); }
+
+/* Editorial info list (no boxes) */
+.info { margin: 10px 0 0; border-top: 1px solid var(--blushline); }
+.info div { display: grid; grid-template-columns: 150px 1fr; gap: 18px; padding: 16px 0; border-bottom: 1px solid var(--blushline); }
+.info dt { font-family: SerifI, Georgia, serif; font-style: italic; font-size: 19px; line-height: 1.3; color: var(--muted); }
+.info dd { margin: 0; font-size: 15px; color: var(--ink); align-self: center; }
+@media (max-width: 520px) { .info div { grid-template-columns: 1fr; gap: 2px; } }
+
+.notes-wrap { margin-top: 44px; }
+.notes { list-style: none; counter-reset: n; margin: 10px 0 0; padding: 0; border-top: 1px solid var(--blushline); }
+.notes li { counter-increment: n; display: flex; align-items: baseline; gap: 16px; padding: 15px 0; border-bottom: 1px solid var(--blushline); font-size: 15px; }
+.notes li::before { content: counter(n); flex: none; width: 18px; font-family: SerifI, Georgia, serif; font-style: italic; font-size: 21px; line-height: 1; color: var(--rose); }
+
+/* Price tiles: same calm style, no coloured header */
+.price.card { border-color: var(--blushline); }
+.p-head { display: flex; justify-content: space-between; align-items: baseline; padding: 20px 18px 0; }
+.p-name { font-size: 15px; font-weight: 500; }
+.p-dur { font-family: SerifI, Georgia, serif; font-style: italic; font-size: 18px; color: var(--muted); }
+.p-amount { padding-top: 18px !important; }
