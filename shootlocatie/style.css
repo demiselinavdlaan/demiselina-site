@@ -1,6 +1,6 @@
+@font-face { font-family: Script; src: url(fonts/script.woff2) format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: SerifI; src: url(fonts/serif-italic.woff2) format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
 @font-face { font-family: Geist; src: url(fonts/geist.woff2) format("woff2"); font-weight: 100 900; font-display: swap; }
-@font-face { font-family: DMMono; src: url(fonts/dmmono-400.woff2) format("woff2"); font-weight: 400; font-display: swap; }
-@font-face { font-family: DMMono; src: url(fonts/dmmono-500.woff2) format("woff2"); font-weight: 500; font-display: swap; }
 
 :root {
   --wall: #d5dce4;
@@ -13,6 +13,9 @@
   --line: #e4e4e7;
   --band: #f4f4f5;
   --muted: #71717a;
+  --rose: #7a1e22;
+  --blush: #faf5f2;
+  --blushline: #efe6e1;
 }
 
 * { box-sizing: border-box; }
@@ -34,12 +37,9 @@ a { color: inherit; }
 .soft { color: var(--ink45); }
 
 .pill {
-  display: inline-flex; align-items: center;
-  height: 32px; padding: 0 14px; border-radius: 16px;
-  font-family: DMMono, ui-monospace, monospace; font-size: 11px; font-weight: 500; letter-spacing: .02em; text-transform: uppercase; color: rgba(255,255,255,.92);
-  background: rgba(255,255,255,.16);
-  box-shadow: inset 0 0 0 1px rgba(255,255,255,.32);
-  -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px);
+  display: inline-block;
+  font-family: Script, "Snell Roundhand", cursive; font-size: 30px; line-height: 1; color: #fff;
+  text-shadow: 0 1px 12px rgba(24,24,27,.25);
 }
 
 h1, h2 { font-family: Geist, "Helvetica Neue", Arial, sans-serif; font-weight: 300; letter-spacing: -0.035em; margin: 0; }
@@ -47,10 +47,8 @@ h1 { font-size: clamp(38px, 9.4vw, 76px); line-height: 1.0; }
 h2 { font-size: clamp(28px, 6.6vw, 48px); line-height: 1.06; max-width: 780px; }
 
 .label {
-  display: inline-flex; align-items: center;
-  height: 28px; padding: 0 12px; border-radius: 14px; margin: 0 0 18px;
-  font-family: DMMono, ui-monospace, monospace; font-size: 11px; font-weight: 500; letter-spacing: .02em; text-transform: uppercase; color: var(--ink70);
-  background: var(--band); box-shadow: inset 0 0 0 1px var(--line);
+  display: block; margin: 0 0 6px;
+  font-family: Script, "Snell Roundhand", cursive; font-size: 34px; line-height: 1.1; color: var(--rose);
 }
 
 /* Hero */
@@ -93,7 +91,7 @@ h2 { font-size: clamp(28px, 6.6vw, 48px); line-height: 1.06; max-width: 780px; }
   display: grid; grid-template-columns: 1fr 1fr; gap: 8px;
   max-width: 1180px; margin: 40px auto 0; padding: 0 8px;
 }
-.g { position: relative; margin: 0; overflow: hidden; border-radius: 10px; background: var(--band); }
+.g { position: relative; margin: 0; overflow: hidden; border-radius: 14px; background: var(--blush); }
 .g img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; cursor: zoom-in; transition: transform .8s cubic-bezier(.2,.7,.2,1); }
 .g:hover img { transform: scale(1.015); }
 @media (min-width: 760px) { .gallery { max-width: 920px; gap: 12px; padding: 0 24px; } }
@@ -101,16 +99,16 @@ h2 { font-size: clamp(28px, 6.6vw, 48px); line-height: 1.06; max-width: 780px; }
 .g.wide img { aspect-ratio: 4 / 3; object-position: center 60%; }
 
 /* App card */
-.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+.card { background: #fff; border: 1px solid var(--blushline); border-radius: 18px; overflow: hidden; }
 .bandhead {
   display: flex; justify-content: space-between; align-items: baseline;
-  padding: 14px 18px; background: var(--band); border-bottom: 1px solid var(--line);
+  padding: 14px 18px; background: var(--blush); border-bottom: 1px solid var(--blushline);
   font-size: 14px; font-weight: 500;
 }
-.bandhead .n { font-family: DMMono, ui-monospace, monospace; font-size: 12px; color: var(--muted); }
-.row { display: flex; align-items: baseline; gap: 12px; padding: 14px 18px; border-bottom: 1px solid var(--line); font-size: 14.5px; }
+.bandhead .n { font-family: SerifI, Georgia, serif; font-style: italic; font-size: 17px; color: var(--muted); }
+.row { display: flex; align-items: baseline; gap: 12px; padding: 14px 18px; border-bottom: 1px solid var(--blushline); font-size: 14.5px; }
 .row:last-child { border-bottom: 0; }
-.row .sq { width: 6px; height: 6px; background: var(--ink30); flex: none; transform: translateY(-2px); }
+.row .sq { width: 6px; height: 6px; border-radius: 50%; background: #d9b8b4; flex: none; transform: translateY(-2px); }
 .row .k { flex: none; width: 112px; color: var(--muted); }
 .row .v { color: var(--ink); }
 @media (max-width: 480px) { .row:has(.k) { flex-wrap: wrap; row-gap: 2px; } .row:has(.k) .k { width: auto; } .row:has(.k) .v { flex-basis: 100%; padding-left: 18px; } }
@@ -136,9 +134,9 @@ h2 { font-size: clamp(28px, 6.6vw, 48px); line-height: 1.06; max-width: 780px; }
 .contact a { color: var(--ink); }
 
 .foot {
-  display: flex; justify-content: space-between; gap: 12px;
+  display: flex; justify-content: center; gap: 12px; white-space: nowrap;
   margin-top: 80px; padding: 22px 24px 40px; border-top: 1px solid var(--line);
-  font-family: DMMono, ui-monospace, monospace; font-size: 11px; text-transform: uppercase; color: var(--muted);
+  font-family: Script, "Snell Roundhand", cursive; font-size: 22px; color: var(--muted);
 }
 
 /* Lightbox */
