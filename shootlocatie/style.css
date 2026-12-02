@@ -131,7 +131,7 @@ h3 {
   gap: 12px;
   margin: 32px 0 40px;
 }
-@media (min-width: 720px) { .prices { grid-template-columns: repeat(3, 1fr); } }
+@media (min-width: 720px) { .prices { grid-template-columns: repeat(2, 1fr); } }
 .price {
   display: flex;
   flex-direction: column;
