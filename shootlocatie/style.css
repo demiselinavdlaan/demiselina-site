@@ -111,3 +111,4 @@ figure { margin: 0; }
 .film-frame { position: relative; width: 74%; max-width: 330px; margin: 18px auto 0; background: #f3f3f3; }
 .film-frame video { display: block; width: 100%; aspect-ratio: 9 / 16; object-fit: cover; }
 .film-frame .clip { right: 18px; }
+.film-frame.small { width: 62%; max-width: 280px; margin-top: 34px; }
