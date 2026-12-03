@@ -112,3 +112,8 @@ figure { margin: 0; }
 .film-frame video { display: block; width: 100%; aspect-ratio: 9 / 16; object-fit: cover; }
 .film-frame .clip { right: 18px; }
 .film-frame.small { width: 62%; max-width: 280px; margin-top: 34px; }
+
+/* Two rate groups */
+.opt-head { margin: 0; text-align: center; color: var(--ink); }
+.opt-head.second { margin-top: 22px; }
+.opt-note { margin: -14px 0 0; text-align: center; font-size: 13px; color: var(--ink2); }
